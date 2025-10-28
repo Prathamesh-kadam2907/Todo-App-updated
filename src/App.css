@@ -1,0 +1,29 @@
+h1{
+  font-weight: 700;
+  font-size: 45px;
+  margin: 20px;
+  margin-bottom: 20px;
+}
+
+input{
+  width: 100%;
+}
+
+
+
+.Kg-row{
+  margin: 10px 5px;
+}
+
+.kg-button{
+  width: 77px;
+  margin-right: 125px;
+
+}
+
+.star{
+  border: black solid 2px;
+  border-radius: 5px;
+  margin: 50px;
+  box-shadow: rgb(75, 3, 3) 2px 1px 5px 1px;
+}

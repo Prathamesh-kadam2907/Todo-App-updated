@@ -1,0 +1,8 @@
+.welcome{
+  font-size: 20px;
+  font-weight: 700;
+  border: 1px solid #dadada;
+  border-radius: 5px;
+  width: 50%;
+  box-shadow: rgb(97, 84, 84) 1px 1px 1px 1px;
+}
